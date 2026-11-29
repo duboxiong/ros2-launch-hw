@@ -1,7 +1,7 @@
 # ROS2 Humble Launch 事件联动作业
 
 > 仓库根目录 = 工作空间根目录（`src/` 就在根下），clone 下来直接
-> `colcon build --symlink-install` 就能编译。提交 GitHub 前的自检表见 [SUBMIT.md](SUBMIT.md)。
+> `colcon build --symlink-install` 就能编译。
 
 三个功能包，同属一个工作空间 `~/launch_task_ws/src`：
 
@@ -387,10 +387,7 @@ git add .
 git commit -m "feat: ROS2 launch 事件联动作业（三个功能包 + 6 个 launch 文件 + 截图）"
 git push
 ```
-
-完整流程（建仓、SSH / PAT 配置、截图入库、换目录重新 clone 验证、常见报错）见
-[SUBMIT.md](SUBMIT.md)。提交前请逐项打勾那份自检表。
-
+仓库已通过“换一个目录重新 clone 再 `colcon build`”验证，说明 clone 下来即可直接编译。
 ---
 
 ## 勘误（实测补充）
