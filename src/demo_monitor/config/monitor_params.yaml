@@ -1,0 +1,5 @@
+monitor:
+  ros__parameters:
+    topic: chatter
+    log_file: monitor_log.txt
+    lifetime_sec: 15.0     # 自退出条件（1）：启动后运行满 15 秒主动退出

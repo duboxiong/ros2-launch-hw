@@ -1,0 +1,22 @@
+# colcon 构建产物 —— 绝对不要提交
+build/
+install/
+log/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 运行期产生的日志（仓库根目录这份不入库；想留证据就把真实内容另存成
+# docs/monitor_log.sample.txt 再提交，截图也有）
+/monitor_log.txt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# 压缩包不要入库
+*.zip

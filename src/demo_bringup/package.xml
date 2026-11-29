@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>demo_bringup</name>
+  <version>0.1.0</version>
+  <description>Launch 作业功能包 3：纯 launch 包，存放 basic.launch.py / chain.launch.py 等全部 launch 文件</description>
+  <maintainer email="student@example.com">Duboxiong</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- launch 侧依赖：运行期才需要，所以用 exec_depend -->
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+
+  <!-- 被本包 launch 文件启动的两个节点包 -->
+  <exec_depend>demo_nodes_cpp</exec_depend>
+  <exec_depend>demo_monitor</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
