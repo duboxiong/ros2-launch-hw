@@ -1,7 +1,5 @@
 # ROS2 Humble Launch 事件联动作业
 
-**姓名**：____________　**学号**：____________　**班级**：____________
-
 > 仓库根目录 = 工作空间根目录（`src/` 就在根下），clone 下来直接
 > `colcon build --symlink-install` 就能编译。提交 GitHub 前的自检表见 [SUBMIT.md](SUBMIT.md)。
 
